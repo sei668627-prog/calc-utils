@@ -12,7 +12,9 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(add(2, 3), 5)
         self.assertEqual(add(-1, 1), 0)
 
-    # NOTE: subtract() has no test yet.
+    def test_subtract(self):
+        self.assertEqual(subtract(5, 2), 3)
+        self.assertEqual(subtract(0, 4), -4)
 
 
 if __name__ == "__main__":
