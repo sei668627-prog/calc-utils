@@ -2,7 +2,7 @@
 
 A tiny, dependency-free calculator library written in Python.
 
-It is desinged to be a friendly first project for practicing pull requests.
+It is designed to be a friendly first project for practicing pull requests.
 
 ## Features
 
